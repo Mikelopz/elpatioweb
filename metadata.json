@@ -1,0 +1,6 @@
+{
+  "name": "El Patio | Gimnasio y entrenamiento personalizado",
+  "description": "Gimnasio familiar al aire libre en Rawson, San Juan. Calistenia, funcional, musculación, preparación física, híbrido y aeróbico con pase libre y atención personalizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

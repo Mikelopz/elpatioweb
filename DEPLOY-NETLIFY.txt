@@ -1,0 +1,20 @@
+EL PATIO — PUBLICACIÓN EN NETLIFY
+
+Configuración del sitio:
+- Build command: npm run build
+- Publish directory: dist
+- Node: 22 (ya indicado en netlify.toml)
+
+Para publicar manualmente:
+1. Instalar Node.js 22.
+2. Descomprimir este proyecto.
+3. Abrir una terminal dentro de la carpeta del proyecto.
+4. Ejecutar: npm install
+5. Ejecutar: npm run build
+6. Si la compilación termina correctamente, subir la carpeta dist a Netlify.
+
+También se puede conectar el proyecto a un repositorio Git y dejar que Netlify
+instale dependencias y ejecute el build usando la configuración de netlify.toml.
+
+Las fotografías fueron optimizadas para reducir el peso de descarga manteniendo
+el encuadre y una resolución adecuada para pantallas de alta densidad.
